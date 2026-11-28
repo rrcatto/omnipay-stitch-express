@@ -21,7 +21,7 @@ composer require league/omnipay rrcatto/omnipay-stitch-express
 
 ## Basic use
 
-The gateway is `Stitch`. Its parameters are your Stitch Express client ID and secret (Settings, Developers; test
+The gateway is `StitchExpress`. Its parameters are your Stitch Express client ID and secret (Settings, Developers; test
 credentials start with `test-` and are test mode) and, for webhooks, the signing secret `registerWebhook()` gave you.
 
 ```php
